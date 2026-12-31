@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,Pass\Fail,evidence
+T01,Normal input,Total Sales=933826 and Total Profit=839710,Both KPIs matched the Excel totals,PASS,T04_KPI_Reconciliation
+T02,Missing or empty input,Empty input should return 0 rows,"power Query displayed""This table has no rows""",PASS,T04_Empty_Input_Teast
+T03,Constraint violation,Invalid units value should be rejected,abc was detected as error,PASS,T04_Constraint_Error
